@@ -4,7 +4,7 @@ Practice for the **oral part of Norskprøven** (A2–B1 and B1–B2): 10 questio
 
 ![Two young adults share earphones and practise speaking](img/hero.webp)
 
-**[Open the practice page](https://sebastianam.github.io/muntlig-norskprove/)** · **[Download the Anki deck](https://sebastianam.github.io/muntlig-norskprove/muntlig-norskprove.apkg)** (107 cards with sound)
+**[Open the practice page](https://sebastianam.github.io/muntlig-norskprove/)** · **[Download the Anki deck](https://sebastianam.github.io/muntlig-norskprove/muntlig-norskprove.apkg)** (107 cards with sound, also [on AnkiWeb](https://ankiweb.net/shared/info/1068531432))
 
 ## What is here
 
@@ -124,7 +124,7 @@ Source: [HK-dir, about the oral test](https://prove.hkdir.no/en/norwegian-langua
 
 ## More practice
 
-- [100 questions and 200 answers](https://liawee.com/norskproven/questions-and-answers?utm_source=github&utm_medium=readme), PDF and sound: the full set these ten come from (paid once)
+- [100 questions and 200 answers](https://liawee.com/norskproven/questions-and-answers?utm_source=github&utm_medium=readme), as Anki cards, PDF and sound: the full set these ten come from (paid once)
 - [20 full mock exams](https://liawee.com/norskproven/book?utm_source=github&utm_medium=readme) with sound and an online exam room (paid once)
 - [A mock exam for two in the browser](https://liawee.com/norskproven/muntlig?utm_source=github&utm_medium=readme), free
 - [Find someone to speak Norwegian with](https://liawee.com/?utm_source=github&utm_medium=readme) on Liawee, free
