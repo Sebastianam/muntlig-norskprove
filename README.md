@@ -126,6 +126,7 @@ Source: [HK-dir, about the oral test](https://prove.hkdir.no/en/norwegian-langua
 
 - [100 questions and 200 answers](https://liawee.com/norskproven/questions-and-answers?utm_source=github&utm_medium=readme), as Anki cards, PDF and sound: the full set these ten come from (paid once)
 - [20 full mock exams](https://liawee.com/norskproven/book?utm_source=github&utm_medium=readme) with sound and an online exam room (paid once)
+- [Free listening tests at A2, B1 and B2](https://lytt.liawee.com/en?utm_source=github&utm_medium=readme), with every text and answer
 - [A mock exam for two in the browser](https://liawee.com/norskproven/muntlig?utm_source=github&utm_medium=readme), free
 - [Find someone to speak Norwegian with](https://liawee.com/?utm_source=github&utm_medium=readme) on Liawee, free
 
