@@ -139,3 +139,5 @@ Gratis øving til muntlig norskprøve: 10 spørsmål med to eksempelsvar hver, 2
 Texts, sound and cards: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Credit “Liawee, liawee.com”. The photo, book covers and Liawee logo are not included. The fonts Rubik and Bricolage Grotesque use the SIL Open Font License.
 
 Made by [Liawee](https://liawee.com/?utm_source=github&utm_medium=readme). Liawee is not connected to HK-dir.
+
+**Listening:** [200 Norwegian sentences with audio for Anki, A2–B2](https://lytt.liawee.com/en/anki?from=github), free, at normal speed and slowly.
